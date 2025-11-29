@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/tv_title_setting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Setting"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:textColor="#333333"/>
+
+    <TextView
+        android:id="@+id/tv_description"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Choosing the right theme sets the tone and personality of your app."
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title_setting"
+        android:textColor="#888888"/>
+
+    <LinearLayout
+        android:id="@+id/color_picker_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="40dp"
+        android:gravity="center"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_description">
+
+        <View
+            android:id="@+id/view_color_blue"
+            android:tag="BLUE"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/circle_color_blue"
+            android:layout_marginEnd="20dp" />
+
+        <View
+            android:id="@+id/view_color_pink"
+            android:tag="PINK"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/circle_color_pink"
+            android:layout_marginEnd="20dp" />
+
+        <View
+            android:id="@+id/view_color_dark"
+            android:tag="DARK"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/circle_color_dark" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_apply"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Apply"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:backgroundTint="#007AFF"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/color_picker_container" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
